@@ -1,0 +1,35 @@
+{
+  "name": "ddd-core",
+  "version": "0.1.0",
+  "description": "Domain-Driven Design building blocks for TypeScript — ValueObject, Entity, AggregateRoot, Result, and Guard",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JeanHaro/ddd-core.git"
+  },
+  "homepage": "https://github.com/JeanHaro/ddd-core#readme",
+  "bugs": {
+      "url": "https://github.com/JeanHaro/ddd-core/issues"
+  },
+  "keywords": [],
+  "author": "Jean Haro",
+  "license": "MIT",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.1.1",
+      "onFail": "download"
+    }
+  },
+  "types": "dist/index.d.ts",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.9",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.9"
+  }
+}
