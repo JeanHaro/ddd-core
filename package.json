@@ -1,5 +1,5 @@
 {
-  "name": "ddd-core",
+  "name": "@jeanharo98/ddd-core",
   "version": "0.1.0",
   "description": "Domain-Driven Design building blocks for TypeScript — ValueObject, Entity, AggregateRoot, Result, and Guard",
   "main": "dist/index.js",
